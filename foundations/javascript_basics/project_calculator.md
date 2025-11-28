@@ -52,7 +52,7 @@ Here are some use cases (expectations about your project):
    - Make sure that your calculator only runs an operation when supplied with two numbers and an operator by the user. Example: you enter a number (`2`), followed by an operator button (`+`). You press the operator button (`+`) a second consecutive time. Your calculator should not evaluate this as (`2 + 2`) and should not display the result (`4`). If consecutive operator buttons are pressed, your calculator should not run any evaluations, it should only take the last operator entered to be used for the next operation.
    - When a result is displayed, pressing a new digit should clear the result and start a new calculation instead of appending the digit to the existing result. Check whether this is the case on your calculator!
 
-Before moving on, make sure all the functionality described so far behave as expected. Writing new features and fixing bugs can break earlier functionality unintentionally, so confirm these still work correctly.  
+Before moving on, make sure all the functionality described so far behave as expected. Writing new features and fixing bugs can break earlier functionality unintentionally, so confirm everything still works correctly.  
 
 #### Extra credit
 
